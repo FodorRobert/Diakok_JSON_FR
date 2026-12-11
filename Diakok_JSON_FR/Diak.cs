@@ -8,36 +8,36 @@ namespace Diakok_JSON_FR
 {
     public class Nev
     {
-        public Nev(string keresztnev, string vezeteknev)
+        public Nev(string keresztnév, string vezeteknév)
         {
-            this.keresztnev = keresztnev;
-            this.vezeteknev = vezeteknev;
+            this.keresztnév = keresztnév;
+            this.vezeteknév = vezeteknév;
         }
 
-        public string keresztnev { get; set; }
-        public string vezeteknev { get; set; }
+        public string keresztnév { get; set; }
+        public string vezeteknév { get; set; }
 
         public override string ToString()
         {
-            return vezeteknev + " " + keresztnev;
+            return vezeteknév + " " + keresztnév;
         }
     }
 
     public class Diak
     {
-        public Diak(Nev nev, string telefonszam, string emailcim, int zsebpenz, string telefontipus)
+        public Diak(Nev név, string telefonszám, string emailcím, int zsebpénz, string telefonTípus)
         {
-            this.név = nev;
-            this.telefonszám = telefonszam;
-            this.emailcím = emailcim;
-            this.zsebpénz = zsebpenz;
-            this.telefontípus = telefontipus;
+            this.név = név;
+            this.telefonszám = telefonszám;
+            this.emailcím = emailcím;
+            this.zsebpénz = zsebpénz;
+            this.telefonTípus = telefonTípus;
         }
 
         public Nev név { get; set; }
         public string telefonszám { get; set; }
         public string emailcím { get; set; }
         public int zsebpénz { get; set; }
-        public string telefontípus { get; set; }
+        public string telefonTípus { get; set; }
     }
 }

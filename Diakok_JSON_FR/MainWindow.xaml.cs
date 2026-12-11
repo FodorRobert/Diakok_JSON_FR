@@ -69,5 +69,23 @@ namespace Diakok_JSON_FR
             var d = dataGrid.SelectedItem as Diak;
             diakok.Remove(d);
         }
+
+        private void modosit(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void kivalasztas(object sender, SelectionChangedEventArgs e)
+        {
+            if(dataGrid.SelectedItem is Diak d)
+            {
+                keresztnev.Text = d.név.keresztnév;
+                vezeteknev.Text = d.név.vezeteknév;
+                telefonszam.Text = d.telefonszám;
+                email.Text = d.emailcím;
+                zsebpenz.Text = d.zsebpénz.ToString();
+                TelefonTipus.Text = d.telefonTípus;
+            };
+        }
     }
 }

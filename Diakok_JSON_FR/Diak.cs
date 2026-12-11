@@ -19,10 +19,7 @@ namespace Diakok_JSON_FR
 
         public override string ToString()
         {
-            this.keresztnev = keresztnev;
-            this.vezeteknev = vezeteknev;
-
-            return base.ToString();
+            return vezeteknev + " " + keresztnev;
         }
     }
 
@@ -30,17 +27,17 @@ namespace Diakok_JSON_FR
     {
         public Diak(Nev nev, string telefonszam, string emailcim, int zsebpenz, string telefontipus)
         {
-            this.nev = nev;
-            this.telefonszam = telefonszam;
-            this.emailcim = emailcim;
-            this.zsebpenz = zsebpenz;
-            this.telefontipus = telefontipus;
+            this.név = nev;
+            this.telefonszám = telefonszam;
+            this.emailcím = emailcim;
+            this.zsebpénz = zsebpenz;
+            this.telefontípus = telefontipus;
         }
 
-        public Nev nev { get; set; }
-        public string telefonszam { get; set; }
-        public string emailcim { get; set; }
-        public int zsebpenz { get; set; }
-        public string telefontipus { get; set; }
+        public Nev név { get; set; }
+        public string telefonszám { get; set; }
+        public string emailcím { get; set; }
+        public int zsebpénz { get; set; }
+        public string telefontípus { get; set; }
     }
 }

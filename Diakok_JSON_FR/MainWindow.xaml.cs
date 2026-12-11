@@ -14,6 +14,7 @@ using System.Windows.Navigation;
 using System.Windows.Shapes;
 using System.IO;
 using System.Text.Json;
+using System.Text.Encodings.Web;
 
 namespace Diakok_JSON_FR
 {
@@ -54,6 +55,11 @@ namespace Diakok_JSON_FR
                 TelefonTipus.Text);
             diakok.Add(uj);
             dataGrid.Items.Refresh();
+            var options = new JsonSerializerOptions
+            {
+                WriteIndented = true,
+                Encoder = JavaScriptEncoder.Create(System.Text.Unicode.UnicodeRanges.All)
+            };
             string fajlba = JsonSerializer.Serialize(diakok);
             File.WriteAllText("diakok.json", fajlba);
         }

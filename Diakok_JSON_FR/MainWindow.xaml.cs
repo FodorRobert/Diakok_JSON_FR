@@ -21,6 +21,8 @@ namespace Diakok_JSON_FR
     /// </summary>
     public partial class MainWindow : Window
     {
+        List<Diak> diakok = new List<Diak>(); 
+
         public MainWindow()
         {
             InitializeComponent();
@@ -30,6 +32,7 @@ namespace Diakok_JSON_FR
         private void Load()
         {
             string diakokString = File.ReadAllText("diakok.json");
+
         }
     }
 }

@@ -19,6 +19,8 @@
             <TextBox x:Name="keresztnev" Margin="5"/>
             <Label Content="Telefonszám: "/>
             <TextBox x:Name="telefonszam" Margin="5"/>
+            <Label Content="Email cím: "/>
+            <TextBox x:Name="email" Margin="5"/>
             <Label Content="Zsebpénz: "/>
             <TextBox x:Name="zsebpenz" Margin="5"/>
             <ComboBox x:Name="TelefonTipus" Margin="5" SelectedIndex="1">

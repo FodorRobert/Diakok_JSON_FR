@@ -47,7 +47,15 @@ namespace Diakok_JSON_FR
 
         private void hozzaadas(object sender, RoutedEventArgs e)
         {
-            
+            Diak uj = new Diak(new Nev(keresztnev.Text, vezeteknev.Text), 
+                telefonszam.Text, 
+                email.Text, 
+                int.Parse(zsebpenz.Text), 
+                TelefonTipus.Text);
+            diakok.Add(uj);
+            dataGrid.Items.Refresh();
+            string fajlba = JsonSerializer.Serialize(diakok);
+            File.WriteAllText("diakok.json", fajlba);
         }
     }
 }

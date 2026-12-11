@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using System.IO;
 
 namespace Diakok_JSON_FR
 {
@@ -23,6 +24,12 @@ namespace Diakok_JSON_FR
         public MainWindow()
         {
             InitializeComponent();
+            Load();
+        }
+
+        private void Load()
+        {
+            string diakokString = File.ReadAllText("diakok.json");
         }
     }
 }

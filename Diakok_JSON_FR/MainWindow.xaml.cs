@@ -13,6 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using System.IO;
+using System.Text.Json;
 
 namespace Diakok_JSON_FR
 {
@@ -31,7 +32,16 @@ namespace Diakok_JSON_FR
 
         private void Load()
         {
-            string diakokString = File.ReadAllText("diakok.json");
+            try
+            {
+                string diakokString = File.ReadAllText("diakok.json");
+                diakok = JsonSerializer.Deserialize<List<Diak>>(diakokString);
+                dataGrid.ItemsSource = diakok;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Hiba történt a diákok betöltésekor: " + ex.Message);
+            }
 
         }
     }

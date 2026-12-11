@@ -16,6 +16,14 @@ namespace Diakok_JSON_FR
 
         public string keresztnev { get; set; }
         public string vezeteknev { get; set; }
+
+        public override string ToString()
+        {
+            this.keresztnev = keresztnev;
+            this.vezeteknev = vezeteknev;
+
+            return base.ToString();
+        }
     }
 
     public class Diak

@@ -11,6 +11,22 @@
             <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
-        <DataGrid x:Name="dataGrid"/>
+        <DataGrid x:Name="dataGrid" Grid.Column="1"/>
+        <StackPanel Grid.Column="0">
+            <Label Content="Vezetéknév: "/>
+            <TextBox x:Name="vezeteknev" Margin="5"/>
+            <Label Content="Keresztnév: "/>
+            <TextBox x:Name="keresztnev" Margin="5"/>
+            <Label Content="Telefonszám: "/>
+            <TextBox x:Name="telefonszam" Margin="5"/>
+            <Label Content="Zsebpénz: "/>
+            <TextBox x:Name="zsebpenz" Margin="5"/>
+            <ComboBox x:Name="TelefonTipus" Margin="5" SelectedIndex="1">
+                <ComboBoxItem Content="Android"/>
+                <ComboBoxItem Content="Iphone"/>
+                <ComboBoxItem Content="Egyéb"/>
+            </ComboBox>
+            <Button Content="Hozzáadás" Margin="5" Click="hozzaadas"/>
+        </StackPanel>
     </Grid>
 </Window>
